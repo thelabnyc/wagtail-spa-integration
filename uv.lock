@@ -1477,7 +1477,7 @@ requires-dist = [
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "coverage", specifier = ">=7.17.5" },
+    { name = "coverage", specifier = ">=7.18.0" },
     { name = "django-cors-headers", specifier = "==4.9.0" },
     { name = "django-stubs", specifier = "==6.1.2" },
     { name = "djangorestframework-stubs", specifier = "==3.18.2" },
