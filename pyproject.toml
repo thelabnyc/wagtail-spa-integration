@@ -35,7 +35,7 @@ email = "thelabdev@thelab.co"
 dev = [
     "mypy (==2.4.1)",
     "django-cors-headers ==4.9.0",
-    "django-stubs (==6.1.2)",
+    "django-stubs (==6.1.3)",
     "djangorestframework-stubs (==3.18.2)",
     "tox>=4.67.20",
     "tox-uv>=1.37.11",
