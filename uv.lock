@@ -1484,7 +1484,7 @@ dev = [
     { name = "isort", specifier = ">=9.0.2" },
     { name = "mypy", specifier = "==2.5.0" },
     { name = "ruff", specifier = ">=0.17.8" },
-    { name = "tox", specifier = ">=4.71.0" },
+    { name = "tox", specifier = ">=4.71.1" },
     { name = "tox-uv", specifier = ">=1.40.1" },
 ]
 
